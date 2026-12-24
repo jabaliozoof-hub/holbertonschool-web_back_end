@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Module for simple pagination helper function."""
 
+from typing import Tuple
 
-def index_range(page: int, page_size: int) -> tuple[int, int]:
+
+def index_range(page: int, page_size: int) -> Tuple[int, int]:
     """Return a tuple of start and end indexes for the given pagination."""
     end_index = page * page_size
     start_index = end_index - page_size
