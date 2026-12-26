@@ -1,2 +1,2 @@
-// Add address attribute to Holberton school documents
-db.school.updateMany({ name: "Holberton school" }, { $set: { address: "972 Mission street" } })
+// Update address for Holberton school documents
+db.school.update({ name: "Holberton school" }, { $set: { address: "972 Mission street" } }, { multi: true })
